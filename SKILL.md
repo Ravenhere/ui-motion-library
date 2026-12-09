@@ -3,9 +3,11 @@ name: ui-motion-library
 description: Reusable micro-interaction specifications for web and app UI. Use when implementing press feedback, elastic toggles, pointer ripples, like bursts, animated checkboxes, or magnetic buttons.
 ---
 
-# UI Motion Library — V1.0
+# UI Motion Library — V1.1
 
-Use these specifications when the user requests one of the six interactions. Respect existing framework, styling, theme tokens, and accessibility conventions. Do not add all six unless requested. Prefer transforms and opacity for smooth animation. Avoid changing layout dimensions during animations.
+Use these specifications when the user requests one of the six micro-interactions or a visual style from this library. Respect existing framework, styling, theme tokens, and accessibility conventions. Do not add effects or styles the user did not request. Prefer transforms and opacity for smooth animation. Avoid changing layout dimensions during UI motion.
+
+The library now covers two layers: (1) reusable interface micro-interactions and (2) expressive visual treatments, including mixed-reality dynamic illustration. See [VISUAL-STYLES.md](VISUAL-STYLES.md) for the visual-style catalog and implementation guidance.
 
 ## 01. Press & Spring Back（按压回弹）
 - Trigger: pointer/touch down; release/cancel.
@@ -50,6 +52,24 @@ Use these specifications when the user requests one of the six interactions. Res
 - Spring: `stiffness: 150`, `damping: 15`.
 - Recommended implementation: compute displacement relative to button center and cap displacement to prevent overlap; the 120px zone should be defined relative to the button's edge (assumption to confirm if exact geometry matters).
 - Enable only on fine-pointer/hover devices; do not interfere with clicking.
+
+## 07. Mixed Reality Dynamic Illustration（混合现实动态插画）
+- Concept: combine a real-world photo/video scene with a deliberately illustrated layer, so the illustration appears to inhabit, respond to, or narrate the live-action environment.
+- Reference: user-provided “五小天鹅” practice screenshots. The visible treatment uses a real waterside scene, a floating/appearing vertical watercolor-paper panel, simplified swan silhouettes in saturated colors, irregular watercolor textures, and hand-drawn yellow water-ripple marks.
+- Visual language:
+  - Preserve the photographic background as the real-world layer; do not repaint the whole scene.
+  - Use a paper-like panel or an irregular painted field as a distinct illustrated stage. Allow it to appear, scale, or reveal progressively.
+  - Build characters from simplified cut-paper shapes and bold color blocks; prioritize readable silhouettes over anatomical detail.
+  - Use warm watercolor washes (ochre, amber, rust, coral) with visible grain, uneven pigment, and soft-edged transitions.
+  - Add sparse hand-drawn marks (ripple loops, strokes, small accents) to connect the illustrated layer to the photographed environment.
+  - Animate in short, readable beats: reveal the paper/stage, introduce the main illustrated character, then add secondary characters or marks. Keep motion expressive rather than mechanically busy.
+- Motion/registration:
+  - If the illustration must follow a moving real object, use object tracking or manually authored keyframes to keep position, scale, and rotation aligned. Do not claim tracking is present when the effect is only a fixed overlay.
+  - If the paper panel itself moves independently of the scene, animate its transform and mask/reveal separately from the character animation.
+  - Use subtle easing and slight hand-drawn wobble where appropriate; avoid jitter that makes the artwork hard to read.
+- Implementation options: HTML/CSS/SVG for layered web artwork; Canvas for procedural paint, grain, and many marks; video compositing tools for footage-based output. Choose the simplest method that meets the requested result and the project's existing stack.
+- Accessibility/performance: provide a reduced-motion alternative; avoid expensive per-frame full-screen filters; pause or simplify decorative animation when off-screen.
+- Do not copy the reference artwork literally. Recreate its visual principles with original shapes, palette, and composition.
 
 ## Global requirements
 - Respect `prefers-reduced-motion`: remove or greatly simplify motion while retaining state feedback.

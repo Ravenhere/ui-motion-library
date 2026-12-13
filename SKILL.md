@@ -3,7 +3,7 @@ name: ui-motion-library
 description: Reusable frontend design specifications for web and app UI. Use when implementing micro-interactions (press feedback, elastic toggles, pointer ripples, like bursts, animated checkboxes, magnetic buttons), choosing colors from the saved palettes, or designing pages in the creative-calendar archive style.
 ---
 
-# UI Motion Library — V1.2
+# UI Motion Library — V1.3
 
 Use these specifications when the user requests one of the six micro-interactions or a visual style from this library. Respect existing framework, styling, theme tokens, and accessibility conventions. Do not add effects or styles the user did not request. Prefer transforms and opacity for smooth animation. Avoid changing layout dimensions during UI motion.
 
@@ -83,6 +83,16 @@ The library now covers four layers: (1) reusable interface micro-interactions, (
 - Use when choosing colors for a new site, redesign, or theme, unless the user gives explicit brand colors.
 - Pick one of the six saved HEX palettes in [COLOR-PRIORITY.md](COLOR-PRIORITY.md), keep its three original values, assign background, text, button, and accent roles, and verify contrast (4.5:1 for body text, 3:1 for large text and essential UI boundaries).
 - Report the palette number, original HEX values, and each color's role when delivering a color scheme.
+
+## 10. Anthropic Frontend Design（官方题材化设计）
+
+- Use for new pages or redesigns that need a distinctive identity grounded in the subject matter, following [third-party/anthropic-frontend-design/SKILL.md](third-party/anthropic-frontend-design/SKILL.md).
+- Selected in the 2026-12-13 side-by-side evaluation. See [EVALUATION.md](EVALUATION.md) for what was tested and dropped.
+
+## 11. Clean Modern Baseline（清爽现代产品风）
+
+- Use [BASELINE-STYLE.md](BASELINE-STYLE.md) when the page should feel friendly, conventional, and quick to understand.
+- Also selected in the same evaluation, alongside the creative-calendar layout in section 08.
 
 ## Global requirements
 - Respect `prefers-reduced-motion`: remove or greatly simplify motion while retaining state feedback.

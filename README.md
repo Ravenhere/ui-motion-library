@@ -10,6 +10,9 @@ A reusable library of interface micro-interactions, expressive visual-style spec
 | [VISUAL-STYLES.md](VISUAL-STYLES.md) | Visual-style catalog, including Mixed Reality Dynamic Illustration |
 | [CREATIVE-CALENDAR.md](CREATIVE-CALENDAR.md) | 创作日历式前端设计：calendar-grid archive layout, dark gallery wall, Chinese/English label division, one-cell-one-world immersive pages |
 | [COLOR-PRIORITY.md](COLOR-PRIORITY.md) | 网页优先配色：six saved HEX palettes, role assignment, and contrast checks (merged from the former `web-color-priority` repository) |
+| [BASELINE-STYLE.md](BASELINE-STYLE.md) | 清爽现代产品风：clean modern SaaS baseline direction, selected in the 2026-12-13 side-by-side evaluation |
+| [third-party/anthropic-frontend-design/](third-party/anthropic-frontend-design/) | Anthropic official frontend-design skill, vendored unchanged under Apache 2.0, selected in the same evaluation |
+| [EVALUATION.md](EVALUATION.md) | 实测记录：which design skills were tested, kept, or dropped, and why |
 
 ## Micro-interactions
 

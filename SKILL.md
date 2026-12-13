@@ -1,13 +1,13 @@
 ---
 name: ui-motion-library
-description: Reusable micro-interaction specifications for web and app UI. Use when implementing press feedback, elastic toggles, pointer ripples, like bursts, animated checkboxes, or magnetic buttons.
+description: Reusable frontend design specifications for web and app UI. Use when implementing micro-interactions (press feedback, elastic toggles, pointer ripples, like bursts, animated checkboxes, magnetic buttons), choosing colors from the saved palettes, or designing pages in the creative-calendar archive style.
 ---
 
-# UI Motion Library — V1.1
+# UI Motion Library — V1.2
 
 Use these specifications when the user requests one of the six micro-interactions or a visual style from this library. Respect existing framework, styling, theme tokens, and accessibility conventions. Do not add effects or styles the user did not request. Prefer transforms and opacity for smooth animation. Avoid changing layout dimensions during UI motion.
 
-The library now covers two layers: (1) reusable interface micro-interactions and (2) expressive visual treatments, including mixed-reality dynamic illustration. See [VISUAL-STYLES.md](VISUAL-STYLES.md) for the visual-style catalog and implementation guidance.
+The library now covers four layers: (1) reusable interface micro-interactions, (2) expressive visual treatments, including mixed-reality dynamic illustration, (3) creative-calendar layout design language, and (4) saved color palettes with role assignment. See [VISUAL-STYLES.md](VISUAL-STYLES.md) for the visual-style catalog, [CREATIVE-CALENDAR.md](CREATIVE-CALENDAR.md) for the calendar-grid archive layout, and [COLOR-PRIORITY.md](COLOR-PRIORITY.md) for color selection.
 
 ## 01. Press & Spring Back（按压回弹）
 - Trigger: pointer/touch down; release/cancel.
@@ -70,6 +70,19 @@ The library now covers two layers: (1) reusable interface micro-interactions and
 - Implementation options: HTML/CSS/SVG for layered web artwork; Canvas for procedural paint, grain, and many marks; video compositing tools for footage-based output. Choose the simplest method that meets the requested result and the project's existing stack.
 - Accessibility/performance: provide a reduced-motion alternative; avoid expensive per-frame full-screen filters; pause or simplify decorative animation when off-screen.
 - Do not copy the reference artwork literally. Recreate its visual principles with original shapes, palette, and composition.
+
+## 08. Creative Calendar Layout（创作日历式布局）
+
+- Use when the user mentions 创作日历， BzsJ, or asks for a portfolio, component library, or cultural exhibition page with an archive feel.
+- Core pattern: compact title block plus a seven-column calendar grid, catalog framing row, three-layer cards (full-bleed image, corner number, bottom title over gradient), dark gallery wall with a low-intensity atmosphere layer, Chinese headings for meaning and uppercase English micro-labels for structure, visible "coming soon" placeholder cells, and one-cell-one-world immersive detail pages.
+- Borrow structure and technique only. Do not copy the reference site's assets, code, or signature effects, and replace the atmosphere layer with the project's own material language.
+- Full rules, migration notes for course and exhibition pages, and a checklist are in [CREATIVE-CALENDAR.md](CREATIVE-CALENDAR.md).
+
+## 09. Color Priority（网页优先配色）
+
+- Use when choosing colors for a new site, redesign, or theme, unless the user gives explicit brand colors.
+- Pick one of the six saved HEX palettes in [COLOR-PRIORITY.md](COLOR-PRIORITY.md), keep its three original values, assign background, text, button, and accent roles, and verify contrast (4.5:1 for body text, 3:1 for large text and essential UI boundaries).
+- Report the palette number, original HEX values, and each color's role when delivering a color scheme.
 
 ## Global requirements
 - Respect `prefers-reduced-motion`: remove or greatly simplify motion while retaining state feedback.

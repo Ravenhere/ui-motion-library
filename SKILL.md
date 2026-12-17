@@ -1,13 +1,18 @@
 ---
 name: ui-motion-library
-description: Reusable frontend design specifications for web and app UI. Use when implementing micro-interactions (press feedback, elastic toggles, pointer ripples, like bursts, animated checkboxes, magnetic buttons), choosing colors from the saved palettes, or designing pages in the creative-calendar archive style.
+description: Reusable frontend design specifications for web and app UI. Use when implementing micro-interactions (press feedback, elastic toggles, pointer ripples, like bursts, animated checkboxes, magnetic buttons), choosing colors from the saved palettes, designing creative-calendar archives, or implementing and reviewing carousels, accordions, tabs, modal dialogs, tooltips and skeleton screens.
 ---
 
-# UI Motion Library — V1.3
+# UI Motion Library — V1.4
 
-Use these specifications when the user requests one of the six micro-interactions or a visual style from this library. Respect existing framework, styling, theme tokens, and accessibility conventions. Do not add effects or styles the user did not request. Prefer transforms and opacity for smooth animation. Avoid changing layout dimensions during UI motion.
+Use these specifications when the user requests a component, interaction, layout, palette or visual style covered here. Respect existing framework, styling, theme tokens, and accessibility conventions. Do not add effects or styles the user did not request. Prefer transforms and opacity for smooth animation. Avoid changing layout dimensions during UI motion.
 
-The library now covers four layers: (1) reusable interface micro-interactions, (2) expressive visual treatments, including mixed-reality dynamic illustration, (3) creative-calendar layout design language, and (4) saved color palettes with role assignment. See [VISUAL-STYLES.md](VISUAL-STYLES.md) for the visual-style catalog, [CREATIVE-CALENDAR.md](CREATIVE-CALENDAR.md) for the calendar-grid archive layout, and [COLOR-PRIORITY.md](COLOR-PRIORITY.md) for color selection.
+## Choose the relevant guidance
+
+- For carousels, accordions, tabs, modal dialogs, tooltips and skeleton screens, use [Component interactions](COMPONENT-INTERACTIONS.md). Check the relevant keyboard, touch and loading states before adding optional motion.
+- For visual treatments, see [Visual styles](VISUAL-STYLES.md). For calendar-grid archives, see [Creative calendar](CREATIVE-CALENDAR.md).
+- For palette selection and color roles, see [Color priority](COLOR-PRIORITY.md).
+- For micro-interactions, use the six patterns below.
 
 ## 01. Press & Spring Back（按压回弹）
 - Trigger: pointer/touch down; release/cancel.

@@ -7,6 +7,7 @@ A reusable library of interface micro-interactions, expressive visual-style spec
 | File | What it covers |
 |---|---|
 | [SKILL.md](SKILL.md) | Entry point. Micro-interaction parameters, triggers, accessibility, and implementation notes, plus pointers to the modules below |
+| [COMPONENT-INTERACTIONS.md](COMPONENT-INTERACTIONS.md) | 组件交互与验收：轮播图、手风琴、标签页、模态弹窗、气泡提示、骨架屏 |
 | [VISUAL-STYLES.md](VISUAL-STYLES.md) | Visual-style catalog, including Mixed Reality Dynamic Illustration |
 | [CREATIVE-CALENDAR.md](CREATIVE-CALENDAR.md) | 创作日历式前端设计：calendar-grid archive layout, dark gallery wall, Chinese/English label division, one-cell-one-world immersive pages |
 | [COLOR-PRIORITY.md](COLOR-PRIORITY.md) | 网页优先配色：six saved HEX palettes, role assignment, and contrast checks (merged from the former `web-color-priority` repository) |
